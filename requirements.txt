@@ -1,0 +1,13 @@
+datasets
+spacy
+rank-bm25
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+openpyxl
+torch
+transformers
+sentencepiece
+sentence-transformers
